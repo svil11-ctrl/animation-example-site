@@ -1,0 +1,152 @@
+body{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:rgb(187, 249, 169);
+}
+
+header,footer{
+    background-color: rgb(30, 48, 46);
+    color: aliceblue;
+    padding: 15px 0;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li{
+    margin: 0 50px;
+}
+
+nav ul li a{
+    color: rgb(213, 236, 217);
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav ul li a:hover{
+    text-decoration: underline;
+}
+
+main{
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+}
+
+section{
+    margin-bottom: 40px;
+}
+
+.Anim-con{
+    display: flex;
+    gap: 20px;
+}
+
+.Box{
+    width: 100px;
+    height: 100px;
+    display: flex;
+    background-color: #aada73;
+    color: darkgreen;
+    font-size: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+}
+
+.jump{
+    animation: jump 2s infinite;
+}
+
+@keyframes jump{
+    0%,20%,50%,80%,100%{
+        transform: translateY(0);
+    }
+    40%{
+        transform: translateY(-75px);
+    }
+    60%{
+        transform: translateY(-50px);
+    }
+}
+
+.slide{
+    animation: slide 2s infinite;
+}
+
+@keyframes slide{
+    0%{
+        transform: translateX(0);
+    }
+    50%{
+        transform: translateX(75px);
+    }
+    100%{
+        transform: translateX(0px);
+    }
+}
+
+.hide{
+    animation: hide 3s infinite;
+}
+
+@keyframes hide{
+    0%    {opacity: 1;}
+    50%  {opacity: 0;}
+    100% {opacity: 1;}
+}
+
+.round{
+    animation: round 5s infinite;
+}
+
+@keyframes round{
+    0%{
+        transform: rotate(0deg);
+    }
+    50%{
+        transform: rotate(180deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+footer{
+    justify-content: center;
+}
+
+@media(max-width:600px){
+    nav ul{
+        flex-direction: column;
+        align-items: center;
+    }
+    .Anim-con{
+        flex-direction: column;
+        align-items: center;
+    }
+    @keyframes slide {
+         0%{
+            transform: translateX(0);
+        }
+        50%{
+            transform: translateX(25px);
+        }
+        100%{
+            transform: translateX(0px);
+        }
+    }
+    main{
+        font-size: 15px;
+        padding: 10px;
+    }
+    header{
+        background-color: rgb(5, 34, 31);
+    }
+}
